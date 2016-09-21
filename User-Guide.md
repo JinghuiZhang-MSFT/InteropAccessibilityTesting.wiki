@@ -2,16 +2,25 @@ Welcome to the InteropAccessibilityTesting wiki!
 
 This tool uses Axe-core on GitHub to complete accessibility test.
 Environment Pre-requisites:
- 	OS: Windows 10
- 	Browser: Chrome
- 	JavaScript runtime Node.js
- 	Grunt:
+
+OS: Windows 10
+
+Browser: Chrome
+
+JavaScript runtime Node.js
+
+Grunt:
+
 After installing Node.js, open Node.js command prompt and input:
+
 npm install -g grunt-cli
 
 Steps:
-1. Get URLs to test. Two approaches:
+
+Step 1. Get URLs to test. Two approaches:
+
 a) From entry webpage:
+
 Input the entry URL (a protocol entry, like [MS-PPT], or entry of all protocols for a specific Microsoft product, like Exchange Server Protocol Documents), then click Get TOC item list
 
  ![Get toc item](https://github.com/JinghuiZhang-MSFT/InteropAccessibilityTesting/blob/master/WikiImage/GetToc.png)
@@ -32,12 +41,14 @@ URLs in the list will be imported:
 
 ![Import Url](https://github.com/JinghuiZhang-MSFT/InteropAccessibilityTesting/blob/master/WikiImage/ImportUrl.png)
  
-2. Set test rules(Optional):
+Step 2. Set test rules(Optional):
+
 By default, link-name, image-alt and color-contrast rules are chosen to test. If additional tests are needed, click Configure test rules, all testable rules will be shown. Check/uncheck them to adjust the testing scope.
 
 ![Configure rules](https://github.com/JinghuiZhang-MSFT/InteropAccessibilityTesting/blob/master/WikiImage/SetRules.png)
  
-3. Test selected web pages:
+Step 3. Test selected web pages:
+
 Click “Start to test”, all selected URLs will be tested:
  
 ![Start testing](https://github.com/JinghuiZhang-MSFT/InteropAccessibilityTesting/blob/master/WikiImage/Test.png)
