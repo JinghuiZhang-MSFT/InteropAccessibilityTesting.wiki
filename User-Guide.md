@@ -1,6 +1,6 @@
 Welcome to the InteropAccessibilityTesting wiki!
 
-This tool uses Axe-core on GitHub to complete accessibility test.
+This tool uses Axe-core on GitHub to complete accessibility test for Office Open Specification on MSDN web pages.
 Environment Pre-requisites:
 
 OS: Windows 10
@@ -19,7 +19,7 @@ Steps:
 
 Step 1. Get URLs to test. Two approaches:
 
-a) From entry webpage:
+a) From entry webpage. If your targeting test webpages are open specification webpages on MSDN, you can use this:
 
 Input the entry URL (a protocol entry, like [MS-PPT], or entry of all protocols for a specific Microsoft product, like Exchange Server Protocol Documents), then click Get TOC item list
 
@@ -33,7 +33,7 @@ The result is as follows. Set a specific path, then click Generate URL list, the
  
 ![Generate Url](https://github.com/JinghuiZhang-MSFT/InteropAccessibilityTesting/blob/master/WikiImage/RunResult.png)
 
-b) From URL list: Click Import URL list, then select the expected list file(.txt)
+b) From URL list. For webpages other than open specification, you can use this: Click Import URL list, then select the expected list file(.txt). In the .txt file, you can list your urls which are to be tested. 
 
 ![select file](https://github.com/JinghuiZhang-MSFT/InteropAccessibilityTesting/blob/master/WikiImage/select.png)
  
